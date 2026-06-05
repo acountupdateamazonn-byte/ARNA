@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Catalogue de Vêtements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mon Catalogue de Vêtements</h1>
+        <p>Découvrez notre collection</p>
+
+        <!-- AJOUT PANIER -->
+        <div id="panier">
+         🛒 Panier : <span id="compteur">0</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalogue">
+
+            <div class="produit">
+                <img src="images/vetement1.jpg" alt="Produit 1">
+                <h2>T-shirt Premium</h2>
+                <p>Description à compléter...</p>
+            </div>
+
+            <div class="produit">
+                <img src="images/vetement2.jpg" alt="Produit 2">
+                <h2>Sweat Moderne</h2>
+                <p>Description à compléter...</p>
+            </div>
+
+            <div class="produit">
+                <img src="images/vetement3.jpg" alt="Produit 3">
+                <h2>Veste Élégante</h2>
+                <p>Description à compléter...</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mon Catalogue</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
